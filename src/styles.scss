@@ -51,7 +51,7 @@ a:hover {
 
 /* Shared section styles used by every content component */
 section {
-  padding: 80px 40px;
+  padding: 40px 40px;
   max-width: 880px;
 }
 section + section {
@@ -238,7 +238,7 @@ button:focus-visible,
   color: var(--text-dim);
 }
 .chip--learning::before {
-  content: '~ ';
+  content: "~ ";
   color: var(--accent-dim);
 }
 
@@ -252,7 +252,7 @@ button:focus-visible,
   margin-bottom: 8px;
 }
 .block-label::before {
-  content: '// ';
+  content: "// ";
 }
 
 /* anchor jumps must clear the sticky mobile bar */
@@ -279,9 +279,11 @@ section[id] {
   padding-left: 28px;
 }
 .gitlog::before {
-  content: '';
+  content: "";
   position: absolute;
-  left: 5px; top: 6px; bottom: 6px;
+  left: 5px;
+  top: 6px;
+  bottom: 6px;
   width: 1px;
   background: var(--line);
 }
@@ -289,12 +291,16 @@ section[id] {
   position: relative;
   padding-bottom: 32px;
 }
-.commit:last-child { padding-bottom: 0; }
+.commit:last-child {
+  padding-bottom: 0;
+}
 .commit::before {
-  content: '';
+  content: "";
   position: absolute;
-  left: -28px; top: 4px;
-  width: 11px; height: 11px;
+  left: -28px;
+  top: 4px;
+  width: 11px;
+  height: 11px;
   border-radius: 50%;
   background: var(--bg);
   border: 2px solid var(--accent);

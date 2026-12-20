@@ -39,5 +39,15 @@ export class EducationComponent {
     { id: 'jlptN2', name: 'JLPT N2', status: 'pending' },
   ];
 
-  languages = ['uz', 'ru', 'en', 'jp'];
+  languages: LanguageSkill[] = [
+    { id: 'uz', flag: 'uz' },
+    { id: 'ru', flag: 'ru' },
+    { id: 'en', flag: 'us' },
+    { id: 'jp', flag: 'jp', learning: true },
+  ];
+}
+interface LanguageSkill {
+  id: string; // i18n: education.languages.<id>.{name,level}
+  flag: string; // assets/flags/<flag>.svg
+  learning?: boolean;
 }

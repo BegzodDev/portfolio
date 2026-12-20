@@ -14,9 +14,15 @@
       appScrollReveal="fade-left"
       [revealDelay]="i * 120"
     >
-      <div class="commit-hash">{{ "education.items." + e.id + ".period" | transloco }}</div>
-      <h4 class="commit-msg">{{ "education.items." + e.id + ".name" | transloco }}</h4>
-      <div class="commit-meta">{{ "education.items." + e.id + ".field" | transloco }}</div>
+      <div class="commit-hash">
+        {{ "education.items." + e.id + ".period" | transloco }}
+      </div>
+      <h4 class="commit-msg">
+        {{ "education.items." + e.id + ".name" | transloco }}
+      </h4>
+      <div class="commit-meta">
+        {{ "education.items." + e.id + ".field" | transloco }}
+      </div>
     </article>
   </div>
 
@@ -31,10 +37,16 @@
     >
       <div class="cert-top">
         <h4 class="cert-name">{{ c.name }}</h4>
-        <span class="status status--{{ c.status }}">{{ "education.status." + c.status | transloco }}</span>
+        <span class="status status--{{ c.status }}">{{
+          "education.status." + c.status | transloco
+        }}</span>
       </div>
-      <p class="cert-sub">{{ "education.certs." + c.id + ".sub" | transloco }}</p>
-      <p class="cert-value" *ngIf="c.hasValue">{{ "education.certs." + c.id + ".value" | transloco }}</p>
+      <p class="cert-sub">
+        {{ "education.certs." + c.id + ".sub" | transloco }}
+      </p>
+      <p class="cert-value" *ngIf="c.hasValue">
+        {{ "education.certs." + c.id + ".value" | transloco }}
+      </p>
       <a
         *ngIf="c.certUrl"
         class="cert-link"
@@ -47,11 +59,32 @@
   </ul>
   <p class="note">{{ "education.note" | transloco }}</p>
 
-  <h3 class="sub-title" id="languages">{{ "education.langTitle" | transloco }}</h3>
-  <dl class="stack-list lang-list" appScrollReveal="fade-up">
-    <div class="stack-row" *ngFor="let l of languages">
-      <dt class="key">{{ "education.languages." + l + ".name" | transloco }}</dt>
-      <dd class="value">{{ "education.languages." + l + ".level" | transloco }}</dd>
-    </div>
-  </dl>
+  <h3 class="sub-title" id="languages">
+    {{ "education.langTitle" | transloco }}
+  </h3>
+  <ul class="lang-grid">
+    <li
+      class="lang-card"
+      *ngFor="let l of languages; let i = index"
+      [class.lang-card--learning]="l.learning"
+      appScrollReveal="fade-up"
+      [revealDelay]="i * 80"
+    >
+      <img
+        class="lang-card__flag"
+        [src]="'assets/flags/' + l.flag + '.svg'"
+        width="32"
+        height="22"
+        alt=""
+      />
+      <div class="lang-card__text">
+        <h4 class="lang-card__name">
+          {{ "education.languages." + l.id + ".name" | transloco }}
+        </h4>
+        <p class="lang-card__level">
+          {{ "education.languages." + l.id + ".level" | transloco }}
+        </p>
+      </div>
+    </li>
+  </ul>
 </section>
