@@ -1,0 +1,47 @@
+<section id="skills" aria-labelledby="skills-title">
+  <p class="section-tag" [revealOnce]="true" appScrollReveal="fade-up">
+    {{ "skills.tag" | transloco }}
+  </p>
+  <h2
+    id="skills-title"
+    [revealOnce]="true"
+    appScrollReveal="fade-up"
+    [revealDelay]="80"
+  >
+    {{ "skills.title" | transloco }}
+  </h2>
+
+  <ul class="legend" aria-hidden="true">
+    <li><span class="chip">&nbsp;</span>{{ "skills.legend.practical" | transloco }}</li>
+    <li>
+      <span class="chip chip--learning">&nbsp;</span
+      >{{ "skills.legend.learning" | transloco }}
+    </li>
+  </ul>
+
+  <div class="skill-grid">
+    <article
+      class="skill-group"
+      *ngFor="let g of groups; let i = index"
+      [class.skill-group--learning]="g.learning"
+      [revealOnce]="true"
+      appScrollReveal="fade-up"
+      [revealDelay]="i * 70"
+    >
+      <h3 class="skill-group__title">
+        {{ g.title | transloco }}
+        <span *ngIf="g.learning" class="badge">{{
+          "skills.learningBadge" | transloco
+        }}</span>
+      </h3>
+      <ul class="chips">
+        <li class="chip" *ngFor="let s of g.items" [class.chip--learning]="s.learning">
+          {{ s.name }}
+          <span class="sr-only" *ngIf="s.learning"
+            >({{ "skills.legend.learning" | transloco }})</span
+          >
+        </li>
+      </ul>
+    </article>
+  </div>
+</section>

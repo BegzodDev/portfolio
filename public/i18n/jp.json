@@ -5,7 +5,7 @@
     "name": "ベクゾド",
     "surname": "コディルボエフ",
     "role": "Angular・.NET フルスタックエンジニア",
-    "lead": "日本を拠点に活動するフルスタックエンジニアです。Angular と .NET を活用し、高品質な Web アプリケーションやスタートアップ向けサービスの開発に取り組んでいます。",
+    "lead": "日本を拠点とするフルスタックエンジニアです。Angular・TypeScript・C#・.NET を用いた業務向け Web アプリケーションの開発経験があり、バックエンド、クラウド、システムアーキテクチャ、分散システムに関心を持っています。",
     "ctaProjects": "プロジェクトを見る",
     "ctaContact": "お問い合わせ",
     "terminal": {
@@ -15,26 +15,25 @@
       "skillsOut": "Angular, TypeScript, ASP.NET Core, C#, PostgreSQL, SQL Server, Docker"
     },
     "summaryTitle": "自己紹介",
-    "summaryP1": "Angular と .NET を専門とするフルスタックエンジニアとして、フロントエンドからバックエンドまで一貫した Web アプリケーション開発を行っています。REST API の設計・開発、データベース設計、クラウド環境へのデプロイまで幅広く対応できます。",
-    "summaryP2": "現在は日本語学校で学びながら、日本の IT 業界でキャリアを築くことを目指しています。将来的には、日本でスタートアップを立ち上げる、または Google や Amazon のようなグローバル企業で活躍することが目標です。ウズベク語、ロシア語、日本語を話すことができ、多国籍なチームでも円滑にコミュニケーションを取りながら開発を進めることができます。"
+    "summaryP1": "Angular と .NET を専門とするフルスタックエンジニアとして、フロントエンドからバックエンドまで一貫した Web アプリケーション開発に携わってきました。REST API の実装、JWT による認証・認可、Entity Framework Core とリレーショナルデータベースを用いた開発、デバッグ・テスト・デプロイまで幅広く経験しています。",
+    "summaryP2": "今後も継続的に学習を重ね、新しい技術や知識を積極的に吸収しながら、エンジニアとしてのスキルをさらに高めていきたいと考えています。また、常に変化するIT業界の動向にも関心を持ち、学んだことを実際の開発に活かしながら、より価値のあるサービスを提供できるエンジニアを目指しています。"
   },
-
   "stack": {
     "frontend": {
       "key": "フロントエンド",
-      "value": "Angular, TypeScript"
+      "value": "Angular, TypeScript, PrimeNG"
     },
     "backend": {
       "key": "バックエンド",
-      "value": "ASP.NET Core, C#"
+      "value": "C#, ASP.NET Core, EF Core"
     },
     "database": {
       "key": "データベース",
-      "value": "PostgreSQL, SQL Server"
+      "value": "PostgreSQL, MySQL, SQL Server"
     },
     "tools": {
       "key": "ツール",
-      "value": "Git, Docker, Azure"
+      "value": "Git, GitHub, Docker, RabbitMQ"
     },
     "languages": {
       "key": "対応言語",
@@ -49,17 +48,18 @@
       "value": "愛知県・日本 🇯🇵"
     }
   },
-
   "sidebar": {
     "role": "ソフトウェアエンジニア",
     "nav": {
       "about": "自己紹介",
       "projects": "プロジェクト",
       "experience": "職務経歴",
-      "contact": "お問い合わせ"
+      "contact": "お問い合わせ",
+      "skills": "技術スキル",
+      "education": "学歴・資格",
+      "learning": "学習中の分野"
     }
   },
-
   "projects": {
     "tag": "Projects",
     "title": "参加したプロジェクト",
@@ -69,70 +69,76 @@
       "uds": {
         "name": "UDS 救急管理システム",
         "description": "救急車と患者をリアルタイムで管理するためのプラットフォーム。",
-        "highlight1": "救急車のリアルタイム追跡",
-        "highlight2": "出動要請と患者管理",
-        "highlight3": "ロールベースのアクセスとレポート",
-        "meta": "Angular • .NET 8 • ASP.NET Core • PostgreSQL • SignalR"
+        "context": "BePro DevHub",
+        "f1": "救急車のリアルタイム追跡",
+        "f2": "出動要請と患者の管理",
+        "f3": "ロールベースのアクセス制御とレポート",
+        "r1": "フロントエンドとバックエンドの両方の開発に参加",
+        "r2": "Angular と .NET によるリアルタイム機能の実装",
+        "i1": "SignalR を用いたリアルタイム通信",
+        "i2": "ユーザーのロールに応じたアクセス制御",
+        "i3": "ASP.NET Core(.NET 8)と PostgreSQL によるバックエンド"
       },
       "medData": {
         "name": "MedData 医療プラットフォーム",
         "description": "患者、医師、予約、医療データを管理するシステム。",
-        "highlight1": "電子カルテ",
-        "highlight2": "予約スケジュール管理",
-        "highlight3": "分析ダッシュボード",
-        "meta": "Angular • ASP.NET Core • EF Core • PostgreSQL"
+        "context": "BePro DevHub",
+        "f1": "電子カルテ",
+        "f2": "予約スケジュール管理",
+        "f3": "分析ダッシュボード",
+        "r1": "医療データ管理モジュールの開発",
+        "r2": "API 連携と業務ロジックの実装",
+        "i1": "Entity Framework Core による PostgreSQL へのデータアクセス",
+        "i2": "データベースのパフォーマンス最適化",
+        "i3": "ASP.NET Core によるバックエンドの業務ロジック"
       },
       "dmsTeeth": {
         "name": "DMS Teeth",
         "description": "歯科クリニック管理システム。",
-        "highlight1": "患者の治療履歴管理",
-        "highlight2": "予約と支払いの管理",
-        "highlight3": "管理者ダッシュボード",
-        "meta": "Angular • .NET • MySQL • JWT Authentication"
+        "context": "BePro DevHub",
+        "f1": "患者の治療履歴管理",
+        "f2": "予約と支払いの管理",
+        "f3": "管理者ダッシュボード",
+        "r1": "患者・予約・医師・支払いを管理するモジュールの開発",
+        "i1": "JWT による認証",
+        "i2": "MySQL によるリレーショナルデータの管理",
+        "i3": ".NET バックエンドと Angular フロントエンド"
       },
       "mokas": {
         "name": "Mokas レストラン POS システム",
         "description": "レストランの注文、メニュー、売上レポートを管理する POS システム。",
-        "highlight1": "POSと注文管理",
-        "highlight2": "メニューと在庫管理",
-        "highlight3": "売上統計ダッシュボード",
-        "meta": "HTML • JavaScript • bootstrap • CSS"
+        "context": "商用プロジェクト",
+        "f1": "POSと注文管理",
+        "f2": "メニューと在庫管理",
+        "f3": "売上統計ダッシュボード",
+        "r1": "システムをゼロから設計・開発",
+        "i1": "HTML・CSS・JavaScript・Bootstrap によるフロントエンド実装"
       }
+    },
+    "labels": {
+      "features": "主な機能",
+      "responsibilities": "担当内容",
+      "implementation": "技術的な実装",
+      "technologies": "使用技術"
     }
   },
-
   "experience": {
     "tag": "Experience",
     "title": "職務経歴",
     "items": {
-      "commitOne": {
-        "msg": "Angular・.NET フルスタック開発者",
-        "meta": "2022年～2024年 | BePro DevHub | ウズベキスタン・タシュケント",
-        "body": "Angular と ASP.NET Core を用いた業務向けWebアプリケーションを開発しました。REST API、JWT認証、Entity Framework Core、PostgreSQL、MySQL、Clean Architecture を活用しました。"
-      },
-      "commitTwo": {
-        "msg": "UDS 救急車管理システム",
-        "meta": "BePro DevHub",
-        "body": "救急車管理システムの開発に参加し、Angular と .NET を用いたリアルタイム機能を実装しました。"
-      },
-      "commitThree": {
-        "msg": "MedData 医療プラットフォーム",
-        "meta": "BePro DevHub",
-        "body": "医療データ管理システムを開発し、API連携、データベース最適化、および業務ロジックの実装を担当しました。"
-      },
-      "commitFour": {
-        "msg": "DMS Teeth 歯科クリニック管理システム",
-        "meta": "BePro DevHub",
-        "body": "患者情報、予約、医師、支払い管理などの機能を開発しました。"
-      },
-      "commitFive": {
-        "msg": "Mokas レストラン管理システム",
-        "meta": "商用プロジェクト",
-        "body": "Angular と ASP.NET Core を使用し、レストラン管理システムをゼロから設計・開発しました。"
+      "bepro": {
+        "msg": "フルスタック開発者",
+        "meta": "2023年4月～2025年3月 | BePro DevHub | ウズベキスタン・タシュケント",
+        "b1": "Angular と ASP.NET Core を用いて、業務向け Web アプリケーションを開発しました。",
+        "b2": "REST API とバックエンドの業務ロジックを実装しました。",
+        "b3": "Entity Framework Core とリレーショナルデータベースを用いた開発を行いました。",
+        "b4": "JWT による認証・認可を実装しました。",
+        "b5": "フロントエンドとバックエンドの両方の開発に携わりました。",
+        "b6": "開発者・デザイナーと連携して開発を進めました。",
+        "b7": "デバッグ、テスト、デプロイに携わりました。"
       }
     }
   },
-
   "contact": {
     "tag": "Contact",
     "title": "お問い合わせ",
@@ -141,6 +147,130 @@
       "email": "メール",
       "linkedin": "LinkedIn",
       "github": "GitHub"
+    },
+    "availability": {
+      "title": "所在地・就業可能時期",
+      "location": {
+        "label": "所在地",
+        "value": "愛知県、日本"
+      },
+      "graduation": {
+        "label": "卒業予定",
+        "value": "2027年3月"
+      },
+      "available": {
+        "label": "就業可能時期",
+        "value": "2027年3月(正社員)"
+      },
+      "relocation": {
+        "label": "転居",
+        "value": "勤務地に応じて対応可能"
+      }
     }
+  },
+  "meta": {
+    "title": "Bekhzod Qodirboev | Angular・.NET フルスタックエンジニア ポートフォリオ",
+    "description": "愛知県在住のフルスタックエンジニア、ベクゾド・コディルボエフのポートフォリオ。Angular・TypeScript・C#・.NET による業務向け Web アプリケーション開発の経験、プロジェクト、技術スキル、学歴・資格を紹介します。"
+  },
+  "a11y": {
+    "skip": "メインコンテンツへスキップ",
+    "language": "言語を選択",
+    "nav": "セクションナビゲーション"
+  },
+  "skills": {
+    "tag": "skills",
+    "title": "技術スキル",
+    "learningBadge": "学習中",
+    "legend": {
+      "practical": "実務経験あり",
+      "learning": "学習中"
+    },
+    "groups": {
+      "frontend": "フロントエンド",
+      "backend": "バックエンド",
+      "database": "データベース",
+      "architecture": "アーキテクチャ",
+      "tools": "ツール・インフラ",
+      "cloud": "クラウド・DevOps"
+    }
+  },
+  "education": {
+    "tag": "education",
+    "title": "学歴・資格",
+    "eduTitle": "学歴",
+    "certTitle": "資格・日本語試験",
+    "langTitle": "語学力",
+    "viewCert": "証明書を見る",
+    "note": "※ NAT-TEST は JLPT とは別の試験です。JLPT N2 は結果発表待ちです。",
+    "status": {
+      "obtained": "取得済み",
+      "score": "スコア",
+      "pending": "結果待ち"
+    },
+    "items": {
+      "tstu": {
+        "name": "タシュケント国立工科大学 (Tashkent State Technical University)",
+        "field": "石油・ガスビジネス (Oil & Gas Business)",
+        "period": "2020年9月～2024年6月"
+      },
+      "iris": {
+        "name": "Iris Japanism Language School",
+        "field": "日本語学校",
+        "period": "2025年4月～2027年3月(卒業予定)"
+      }
+    },
+    "certs": {
+      "jlptN4": {
+        "sub": "日本語能力試験 N4"
+      },
+      "jtest": {
+        "sub": "実用日本語検定 D級",
+        "value": "612点"
+      },
+      "nat": {
+        "sub": "日本語 NAT-TEST Q2",
+        "value": "114 / 180点"
+      },
+      "jlptN2": {
+        "sub": "日本語能力試験 N2"
+      }
+    },
+    "languages": {
+      "uz": {
+        "name": "ウズベク語",
+        "level": "母語"
+      },
+      "ru": {
+        "name": "ロシア語",
+        "level": "流暢"
+      },
+      "en": {
+        "name": "英語",
+        "level": "中級"
+      },
+      "jp": {
+        "name": "日本語",
+        "level": "学習中 · NAT-TEST Q2(114/180)"
+      }
+    }
+  },
+  "learning": {
+    "tag": "learning",
+    "title": "クラウド・システムアーキテクチャへの関心",
+    "lead": "クラウドコンピューティングとシステムアーキテクチャへ技術的な関心を広げ、継続的に学習を進めています。",
+    "note": "学習中のテーマであり、実務経験ではありません",
+    "items": {
+      "i1": "クラウドコンピューティング",
+      "i2": "クラウドアーキテクチャ",
+      "i3": "システム設計",
+      "i4": "分散システム",
+      "i5": "Infrastructure as Code",
+      "i6": "Terraform",
+      "i7": "クラウドインフラストラクチャ",
+      "i8": "スケーラビリティと高可用性"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Bekhzod Qodirboev. All rights reserved."
   }
 }

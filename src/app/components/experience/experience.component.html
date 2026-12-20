@@ -1,22 +1,24 @@
-<section id="contracts">
+<section id="experience" aria-labelledby="experience-title">
   <p class="section-tag" appScrollReveal="fade-up">
     {{ "experience.tag" | transloco }}
   </p>
-  <h2 appScrollReveal="fade-up" [revealDelay]="80">
+  <h2 id="experience-title" appScrollReveal="fade-up" [revealDelay]="80">
     {{ "experience.title" | transloco }}
   </h2>
 
   <div class="gitlog">
-    <div
+    <article
       class="commit"
       *ngFor="let c of commits; let i = index"
       appScrollReveal="fade-left"
       [revealDelay]="i * 150"
     >
-      <div class="commit-hash">{{ c.hash }}</div>
-      <div class="commit-msg">{{ c.msg | transloco }}</div>
+      <div class="commit-hash" aria-hidden="true">{{ c.hash }}</div>
+      <h3 class="commit-msg">{{ c.msg | transloco }}</h3>
       <div class="commit-meta">{{ c.meta | transloco }}</div>
-      <div class="commit-body">{{ c.body | transloco }}</div>
-    </div>
+      <ul class="commit-list">
+        <li *ngFor="let b of c.bullets">{{ b | transloco }}</li>
+      </ul>
+    </article>
   </div>
 </section>

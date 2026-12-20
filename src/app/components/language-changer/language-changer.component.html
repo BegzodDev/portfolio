@@ -5,14 +5,18 @@
   [(ngModel)]="selectedCountry"
   (onChange)="changeLang(selectedCountry.code.toLowerCase())"
   optionLabel="name"
+  [ariaLabel]="'a11y.language' | transloco"
   placeholder="{{ 'stack.languages.key' | transloco }}"
   class="w-24"
 >
   <ng-template #selectedItem let-selectedOption>
     <div style="display: flex; align-items: center; gap: 0.5rem">
       <img
-        src="https://primefaces.org/cdn/primeng/images/demo/flag/flag_placeholder.png"
-        [class]="'flag flag-' + selectedOption.code.toLowerCase()"
+        class="lang-flag"
+        [src]="'assets/flags/' + selectedOption.code.toLowerCase() + '.svg'"
+        width="22"
+        height="15"
+        alt=""
       />
       @if (isMobile() === false) {
         <div>{{ `stack.languages.${selectedOption.code}` | transloco }}</div>
@@ -23,8 +27,11 @@
   <ng-template #item let-country>
     <div style="display: flex; align-items: center; gap: 0.5rem">
       <img
-        src="https://primefaces.org/cdn/primeng/images/demo/flag/flag_placeholder.png"
-        [class]="'flag flag-' + country.code.toLowerCase()"
+        class="lang-flag"
+        [src]="'assets/flags/' + country.code.toLowerCase() + '.svg'"
+        width="22"
+        height="15"
+        alt=""
       />
       @if (isMobile() === false) {
         <div>{{ `stack.languages.${country.code}` | transloco }}</div>

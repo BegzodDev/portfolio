@@ -1,37 +1,70 @@
-<section id="projects">
+<section id="projects" aria-labelledby="projects-title">
   <p class="section-tag" [revealOnce]="true" appScrollReveal="fade-up">
     {{ "projects.tag" | transloco }}
   </p>
-  <h2 [revealOnce]="true" appScrollReveal="fade-up" [revealDelay]="80">
+  <h2
+    id="projects-title"
+    [revealOnce]="true"
+    appScrollReveal="fade-up"
+    [revealDelay]="80"
+  >
     {{ "projects.title" | transloco }}
   </h2>
 
-  <div
+  <article
     class="project-card"
     *ngFor="let p of projects; let i = index"
     [revealOnce]="true"
     appScrollReveal="fade-up"
     [revealDelay]="i * 120"
   >
-    <div class="project-head">
-      <span class="project-name">{{ p.name | transloco }}</span>
-      <!-- <div class="project-links">
-        <a *ngIf="p.demoUrl" [href]="p.demoUrl">{{
-          "projects.liveDemo" | transloco
-        }}</a>
-        <a *ngIf="p.sourceUrl" [href]="p.sourceUrl">{{
-          "projects.source" | transloco
-        }}</a>
-      </div> -->
-    </div>
+    <header class="project-head">
+      <h3 class="project-name">{{ p.id + ".name" | transloco }}</h3>
+      <span class="project-context">{{ p.id + ".context" | transloco }}</span>
+    </header>
+
     <div class="project-body">
-      <p class="project-desc">{{ p.description | transloco }}</p>
-      <div class="diff">
-        <div class="added" *ngFor="let h of p.highlights">
-          {{ h | transloco }}
+      <p class="project-desc">{{ p.id + ".description" | transloco }}</p>
+
+      <h4 class="block-label">{{ "projects.labels.features" | transloco }}</h4>
+      <ul class="diff">
+        <li class="added" *ngFor="let k of keys(p, 'f')">{{ k | transloco }}</li>
+      </ul>
+
+      <div class="project-cols">
+        <div>
+          <h4 class="block-label">
+            {{ "projects.labels.responsibilities" | transloco }}
+          </h4>
+          <ul class="plain-list">
+            <li *ngFor="let k of keys(p, 'r')">{{ k | transloco }}</li>
+          </ul>
         </div>
-        <div class="ctx" *ngIf="p.meta">{{ p.meta | transloco }}</div>
+        <div>
+          <h4 class="block-label">
+            {{ "projects.labels.implementation" | transloco }}
+          </h4>
+          <ul class="plain-list">
+            <li *ngFor="let k of keys(p, 'i')">{{ k | transloco }}</li>
+          </ul>
+        </div>
       </div>
+
+      <h4 class="block-label">
+        {{ "projects.labels.technologies" | transloco }}
+      </h4>
+      <ul class="chips">
+        <li class="chip" *ngFor="let t of p.technologies">{{ t }}</li>
+      </ul>
+
+      <a
+        *ngIf="p.repoUrl"
+        class="btn repo-btn"
+        [href]="p.repoUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        >GitHub</a
+      >
     </div>
-  </div>
+  </article>
 </section>

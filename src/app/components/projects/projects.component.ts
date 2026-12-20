@@ -12,54 +12,50 @@ import { ScrollRevealDirective } from '../../../shared/directives/animations-pip
   styleUrl: './projects.component.scss',
 })
 export class ProjectsComponent {
+  /**
+   * All four projects are private / client projects, so none has a repoUrl.
+   * When a public repository exists, add `repoUrl: 'https://github.com/...'`
+   * and the GitHub button appears automatically.
+   */
   projects: Project[] = [
     {
-      name: 'projects.items.uds.name',
-      demoUrl: '#',
-      sourceUrl: '#',
-      description: 'projects.items.uds.description',
-      highlights: [
-        'projects.items.uds.highlight1',
-        'projects.items.uds.highlight2',
-        'projects.items.uds.highlight3',
-      ],
-      meta: 'projects.items.uds.meta',
+      id: 'projects.items.uds',
+      features: 3,
+      responsibilities: 2,
+      implementation: 3,
+      technologies: ['Angular', '.NET 8', 'ASP.NET Core', 'PostgreSQL', 'SignalR'],
     },
     {
-      name: 'projects.items.medData.name',
-      demoUrl: '#',
-      sourceUrl: '#',
-      description: 'projects.items.medData.description',
-      highlights: [
-        'projects.items.medData.highlight1',
-        'projects.items.medData.highlight2',
-        'projects.items.medData.highlight3',
-      ],
-      meta: 'projects.items.medData.meta',
+      id: 'projects.items.medData',
+      features: 3,
+      responsibilities: 2,
+      implementation: 3,
+      technologies: ['Angular', 'ASP.NET Core', 'EF Core', 'PostgreSQL'],
     },
     {
-      name: 'projects.items.dmsTeeth.name',
-      demoUrl: '#',
-      sourceUrl: '#',
-      description: 'projects.items.dmsTeeth.description',
-      highlights: [
-        'projects.items.dmsTeeth.highlight1',
-        'projects.items.dmsTeeth.highlight2',
-        'projects.items.dmsTeeth.highlight3',
-      ],
-      meta: 'projects.items.dmsTeeth.meta',
+      id: 'projects.items.dmsTeeth',
+      features: 3,
+      responsibilities: 1,
+      implementation: 3,
+      technologies: ['Angular', '.NET', 'MySQL', 'JWT'],
     },
     {
-      name: 'projects.items.mokas.name',
-      demoUrl: '#',
-      sourceUrl: '#',
-      description: 'projects.items.mokas.description',
-      highlights: [
-        'projects.items.mokas.highlight1',
-        'projects.items.mokas.highlight2',
-        'projects.items.mokas.highlight3',
-      ],
-      meta: 'projects.items.mokas.meta',
+      id: 'projects.items.mokas',
+      features: 3,
+      responsibilities: 1,
+      implementation: 1,
+      technologies: ['HTML', 'CSS', 'JavaScript', 'Bootstrap'],
     },
   ];
+
+  /** ['id.f1', 'id.f2', ...] for the i18n groups f / r / i */
+  keys(p: Project, group: 'f' | 'r' | 'i'): string[] {
+    const count =
+      group === 'f'
+        ? p.features
+        : group === 'r'
+          ? p.responsibilities
+          : p.implementation;
+    return Array.from({ length: count }, (_, n) => `${p.id}.${group}${n + 1}`);
+  }
 }

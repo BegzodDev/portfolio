@@ -1,0 +1,57 @@
+<section id="education" aria-labelledby="education-title">
+  <p class="section-tag" appScrollReveal="fade-up">
+    {{ "education.tag" | transloco }}
+  </p>
+  <h2 id="education-title" appScrollReveal="fade-up" [revealDelay]="80">
+    {{ "education.title" | transloco }}
+  </h2>
+
+  <h3 class="sub-title">{{ "education.eduTitle" | transloco }}</h3>
+  <div class="gitlog edu-log">
+    <article
+      class="commit"
+      *ngFor="let e of education; let i = index"
+      appScrollReveal="fade-left"
+      [revealDelay]="i * 120"
+    >
+      <div class="commit-hash">{{ "education.items." + e.id + ".period" | transloco }}</div>
+      <h4 class="commit-msg">{{ "education.items." + e.id + ".name" | transloco }}</h4>
+      <div class="commit-meta">{{ "education.items." + e.id + ".field" | transloco }}</div>
+    </article>
+  </div>
+
+  <h3 class="sub-title">{{ "education.certTitle" | transloco }}</h3>
+  <ul class="cert-grid">
+    <li
+      class="cert-card"
+      *ngFor="let c of certs; let i = index"
+      [class.cert-card--pending]="c.status === 'pending'"
+      appScrollReveal="scale"
+      [revealDelay]="i * 90"
+    >
+      <div class="cert-top">
+        <h4 class="cert-name">{{ c.name }}</h4>
+        <span class="status status--{{ c.status }}">{{ "education.status." + c.status | transloco }}</span>
+      </div>
+      <p class="cert-sub">{{ "education.certs." + c.id + ".sub" | transloco }}</p>
+      <p class="cert-value" *ngIf="c.hasValue">{{ "education.certs." + c.id + ".value" | transloco }}</p>
+      <a
+        *ngIf="c.certUrl"
+        class="cert-link"
+        [href]="c.certUrl"
+        target="_blank"
+        rel="noopener noreferrer"
+        >{{ "education.viewCert" | transloco }}</a
+      >
+    </li>
+  </ul>
+  <p class="note">{{ "education.note" | transloco }}</p>
+
+  <h3 class="sub-title" id="languages">{{ "education.langTitle" | transloco }}</h3>
+  <dl class="stack-list lang-list" appScrollReveal="fade-up">
+    <div class="stack-row" *ngFor="let l of languages">
+      <dt class="key">{{ "education.languages." + l + ".name" | transloco }}</dt>
+      <dd class="value">{{ "education.languages." + l + ".level" | transloco }}</dd>
+    </div>
+  </dl>
+</section>

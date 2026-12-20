@@ -5,6 +5,7 @@
   position: sticky;
   top: 0;
   height: 100vh;
+  height: 100dvh;
   display: flex;
   flex-direction: column;
 }
@@ -58,6 +59,7 @@
     background 0.15s;
 }
 .tree-item a:hover,
+.tree-item a:focus-visible,
 .tree-item a.active {
   color: var(--text);
   background: var(--bg-elevated);
@@ -68,6 +70,14 @@
   color: var(--text-faint);
   margin-left: auto;
   font-size: 11px;
+}
+
+.tree-item a.active .ext {
+  color: var(--accent-dim);
+}
+
+.sidebar nav {
+  overflow-y: auto;
 }
 
 .sidebar-footer {

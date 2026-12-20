@@ -1,0 +1,29 @@
+<section id="learning" aria-labelledby="learning-title">
+  <p class="section-tag" [revealOnce]="true" appScrollReveal="fade-up">
+    {{ "learning.tag" | transloco }}
+  </p>
+  <h2
+    id="learning-title"
+    [revealOnce]="true"
+    appScrollReveal="fade-up"
+    [revealDelay]="80"
+  >
+    {{ "learning.title" | transloco }}
+  </h2>
+  <p class="lead" [revealOnce]="true" appScrollReveal="fade-up" [revealDelay]="120">
+    {{ "learning.lead" | transloco }}
+  </p>
+
+  <div class="term" [revealOnce]="true" appScrollReveal="fade-up" [revealDelay]="160">
+    <div class="term-bar" aria-hidden="true"><span></span><span></span><span></span></div>
+    <div class="term-body">
+      <div class="line" aria-hidden="true">
+        <span class="prompt">$</span> cat learning.md
+      </div>
+      <ul class="learn-list">
+        <li *ngFor="let k of items"><span class="tilde" aria-hidden="true">~</span> {{ k | transloco }}</li>
+      </ul>
+      <div class="line note"># {{ "learning.note" | transloco }}</div>
+    </div>
+  </div>
+</section>

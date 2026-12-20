@@ -7,7 +7,7 @@ interface Commit {
   hash: string;
   msg: string;
   meta: string;
-  body: string;
+  bullets: string[];
 }
 
 @Component({
@@ -18,36 +18,13 @@ interface Commit {
   styleUrl: './experience.component.scss',
 })
 export class ExperienceComponent {
+  /** Projects are described once, in the Projects section, not repeated here. */
   commits: Commit[] = [
     {
       hash: '#a1f9c2e',
-      msg: 'experience.items.commitOne.msg',
-      meta: 'experience.items.commitOne.meta',
-      body: 'experience.items.commitOne.body',
-    },
-    {
-      hash: '#b7d3e91',
-      msg: 'experience.items.commitTwo.msg',
-      meta: 'experience.items.commitTwo.meta',
-      body: 'experience.items.commitTwo.body',
-    },
-    {
-      hash: '#c83f1d2',
-      msg: 'experience.items.commitThree.msg',
-      meta: 'experience.items.commitThree.meta',
-      body: 'experience.items.commitThree.body',
-    },
-    {
-      hash: '#7ab9e4f',
-      msg: 'experience.items.commitFour.msg',
-      meta: 'experience.items.commitFour.meta',
-      body: 'experience.items.commitFour.body',
-    },
-    {
-      hash: '#d1c8a95',
-      msg: 'experience.items.commitFive.msg',
-      meta: 'experience.items.commitFive.meta',
-      body: 'experience.items.commitFive.body',
+      msg: 'experience.items.bepro.msg',
+      meta: 'experience.items.bepro.meta',
+      bullets: [1, 2, 3, 4, 5, 6, 7].map((n) => `experience.items.bepro.b${n}`),
     },
   ];
 }

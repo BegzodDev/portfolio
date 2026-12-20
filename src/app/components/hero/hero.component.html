@@ -5,16 +5,23 @@
 
   <div class="hero-top" [revealOnce]="true" appScrollReveal="fade-up">
     <div class="hero-avatar">
-      <img src="assets/images/avatar2.png" alt="Bekhzod Qodirboev" />
+      <img
+        src="assets/images/avatar.webp"
+        alt="Bekhzod Qodirboev"
+        width="408"
+        height="408"
+        fetchpriority="high"
+        decoding="async"
+      />
     </div>
     <div class="hero-text">
       <h1>
         {{ "about.greeting" | transloco }}
-        <span class="accent name-animate animate__animated animate__bounce">{{
+        <span class="accent name-animate">{{
           "about.name" | transloco
         }}</span>
         <span
-          class="accent surname-animate animate__animated animate__bounce"
+          class="accent surname-animate"
           >{{ "about.surname" | transloco }}</span
         >.<br />
         {{ "about.role" | transloco }}
@@ -64,7 +71,7 @@
       <p>{{ "about.summaryP2" | transloco }}</p>
     </div>
 
-    <div class="stack-list" [revealOnce]="true" appScrollReveal="fade-right">
+    <dl class="stack-list" [revealOnce]="true" appScrollReveal="fade-right">
       <div
         class="stack-row"
         *ngFor="let row of stack; let i = index"
@@ -72,9 +79,9 @@
         appScrollReveal="fade-up"
         [revealDelay]="i * 90"
       >
-        <span class="key">{{ row.key | transloco }}</span>
-        <span class="value">{{ row.value | transloco }}</span>
+        <dt class="key">{{ row.key | transloco }}</dt>
+        <dd class="value">{{ row.value | transloco }}</dd>
       </div>
-    </div>
+    </dl>
   </div>
 </section>

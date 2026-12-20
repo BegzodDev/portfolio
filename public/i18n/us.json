@@ -5,7 +5,7 @@
     "name": "Bekhzod",
     "surname": "Qodirboev",
     "role": "Angular & .NET Full-Stack Developer.",
-    "lead": "A full-stack developer based in Japan, experienced in Angular and .NET technologies, aiming to bring startup ideas to life in the Japanese market.",
+    "lead": "Full-stack developer based in Japan, with experience building business web applications using Angular, TypeScript, C# and .NET. Interested in backend engineering, cloud computing, system architecture and distributed systems.",
     "ctaProjects": "View Projects",
     "ctaContact": "Contact",
     "terminal": {
@@ -15,14 +15,26 @@
       "skillsOut": "Angular, TypeScript, ASP.NET Core, C#, SQL Server, Docker"
     },
     "summaryTitle": "About Me",
-    "summaryP1": "I'm a full-stack developer specializing in Angular and .NET technologies, handling everything from frontend to backend when building web applications. Currently studying at a language school in Japan, planning to break into the Japanese IT market.",
-    "summaryP2": "My long-term goal is to build a startup in Japan or work at major tech companies like Google or Amazon. I speak Uzbek, Russian, and Japanese, which helps me collaborate effectively with diverse teams."
+    "summaryP1": "I'm a full-stack developer specializing in Angular and .NET, working across the frontend and backend of web applications. My experience includes implementing REST APIs, authentication and authorization with JWT, data access with Entity Framework Core and relational databases, and taking part in debugging, testing and deployment.",
+    "summaryP2": "I intend to continue my learning journey, actively absorbing new technologies and knowledge to further enhance my skills as an engineer. Furthermore, by staying attuned to the ever-evolving trends in the IT industry and applying what I have learned to actual development projects, I aim to become an engineer capable of delivering services of even greater value."
   },
   "stack": {
-    "frontend": { "key": "Frontend", "value": "Angular, TypeScript" },
-    "backend": { "key": "Backend", "value": "ASP.NET Core, C#" },
-    "database": { "key": "Database", "value": "SQL Server, PostgreSQL" },
-    "tools": { "key": "Tools", "value": "Git, Docker, Azure" },
+    "frontend": {
+      "key": "Frontend",
+      "value": "Angular, TypeScript, PrimeNG"
+    },
+    "backend": {
+      "key": "Backend",
+      "value": "C#, ASP.NET Core, EF Core"
+    },
+    "database": {
+      "key": "Database",
+      "value": "PostgreSQL, MySQL, SQL Server"
+    },
+    "tools": {
+      "key": "Tools",
+      "value": "Git, GitHub, Docker, RabbitMQ"
+    },
     "languages": {
       "key": "Languages",
       "US": "Eng",
@@ -31,7 +43,10 @@
       "UZ": "Uzb",
       "value": "Uzb · Rus · Eng · Jap"
     },
-    "location": { "key": "Location", "value": "Aichi, Japan 🇯🇵" }
+    "location": {
+      "key": "Location",
+      "value": "Aichi, Japan 🇯🇵"
+    }
   },
   "sidebar": {
     "role": "Software Developer",
@@ -39,7 +54,10 @@
       "about": "about",
       "projects": "projects",
       "experience": "experience",
-      "contact": "contact"
+      "contact": "contact",
+      "skills": "skills",
+      "education": "education",
+      "learning": "learning"
     }
   },
   "projects": {
@@ -49,67 +67,75 @@
     "source": "Source",
     "items": {
       "uds": {
-        "name": "UDS Ambulance Management System",
+        "name": "UDS Emergency Management System",
         "description": "A platform for managing ambulances and patients in real time.",
-        "highlight1": "Real-time ambulance tracking",
-        "highlight2": "Call and patient management",
-        "highlight3": "Role-based access and reporting",
-        "meta": "Angular • .NET 8 • ASP.NET Core • PostgreSQL • SignalR"
+        "context": "BePro DevHub",
+        "f1": "Real-time ambulance tracking",
+        "f2": "Call dispatch and patient management",
+        "f3": "Role-based access and reporting",
+        "r1": "Took part in both frontend and backend development",
+        "r2": "Implemented real-time features with Angular and .NET",
+        "i1": "Real-time communication with SignalR",
+        "i2": "Role-based access control for different user roles",
+        "i3": "ASP.NET Core (.NET 8) backend with a PostgreSQL database"
       },
       "medData": {
         "name": "MedData Healthcare Platform",
         "description": "A system for managing patients, doctors, appointments, and medical records.",
-        "highlight1": "Electronic health records",
-        "highlight2": "Appointment scheduling",
-        "highlight3": "Analytics dashboard",
-        "meta": "Angular • ASP.NET Core • EF Core • PostgreSQL"
+        "context": "BePro DevHub",
+        "f1": "Electronic health records",
+        "f2": "Appointment scheduling",
+        "f3": "Analytics dashboard",
+        "r1": "Developed healthcare data management modules",
+        "r2": "Integrated APIs and implemented business logic",
+        "i1": "Data access with Entity Framework Core on PostgreSQL",
+        "i2": "Database performance optimization",
+        "i3": "Backend business logic in ASP.NET Core"
       },
       "dmsTeeth": {
         "name": "DMS Teeth",
         "description": "A dental clinic management system.",
-        "highlight1": "Patient treatment history tracking",
-        "highlight2": "Appointment and payment management",
-        "highlight3": "Admin dashboard",
-        "meta": "Angular • .NET • MySQL • JWT Authentication"
+        "context": "BePro DevHub",
+        "f1": "Patient treatment history tracking",
+        "f2": "Appointment and payment management",
+        "f3": "Admin dashboard",
+        "r1": "Built modules for patients, appointments, doctors and payments",
+        "i1": "Authentication with JWT",
+        "i2": "Relational data stored in MySQL",
+        "i3": ".NET backend with an Angular frontend"
       },
       "mokas": {
         "name": "Mokas Restaurant POS System",
         "description": "A POS system for managing restaurant orders, menus, and sales reports.",
-        "highlight1": "POS and order management",
-        "highlight2": "Menu and inventory management",
-        "highlight3": "Sales statistics dashboard",
-        "meta": "HTML • JavaScript • bootstrap • CSS"
+        "context": "Commercial project",
+        "f1": "POS and order management",
+        "f2": "Menu and inventory management",
+        "f3": "Sales statistics dashboard",
+        "r1": "Designed and developed the system from scratch",
+        "i1": "Frontend built with HTML, CSS, JavaScript and Bootstrap"
       }
+    },
+    "labels": {
+      "features": "Main features",
+      "responsibilities": "My responsibilities",
+      "implementation": "Technical implementation",
+      "technologies": "Technologies"
     }
   },
   "experience": {
     "tag": "experience",
-    "title": "Work experience & contracts",
+    "title": "Work Experience",
     "items": {
-      "commitOne": {
-        "msg": "Angular & .NET Full-Stack Developer",
-        "meta": "2022 – 2024 | BePro DevHub | Tashkent, Uzbekistan",
-        "body": "Developed enterprise web applications using Angular and ASP.NET Core. Built REST APIs, JWT authentication, and worked with Entity Framework Core, PostgreSQL, MySQL, and Clean Architecture."
-      },
-      "commitTwo": {
-        "msg": "UDS Ambulance Management System",
-        "meta": "BePro DevHub",
-        "body": "Contributed to the development of an ambulance management platform. Implemented real-time features using Angular and .NET technologies."
-      },
-      "commitThree": {
-        "msg": "MedData Healthcare Platform",
-        "meta": "BePro DevHub",
-        "body": "Developed healthcare management modules, integrated APIs, optimized database performance, and implemented business logic."
-      },
-      "commitFour": {
-        "msg": "DMS Teeth Dental Clinic System",
-        "meta": "BePro DevHub",
-        "body": "Built modules for managing patients, appointments, doctors, and payments for a dental clinic management system."
-      },
-      "commitFive": {
-        "msg": "Mokas Restaurant Management System",
-        "meta": "Commercial Project",
-        "body": "Designed and developed a complete restaurant management system from scratch using Angular and ASP.NET Core."
+      "bepro": {
+        "msg": "Full-Stack Developer",
+        "meta": "April 2023 – March 2025 | BePro DevHub | Tashkent, Uzbekistan",
+        "b1": "Developed business-oriented web applications using Angular and ASP.NET Core.",
+        "b2": "Implemented REST APIs and backend business logic.",
+        "b3": "Worked with Entity Framework Core and relational databases.",
+        "b4": "Implemented authentication and authorization using JWT.",
+        "b5": "Participated in frontend and backend development.",
+        "b6": "Collaborated with developers and designers.",
+        "b7": "Participated in debugging, testing and deployment."
       }
     }
   },
@@ -121,6 +147,130 @@
       "email": "Email",
       "linkedin": "LinkedIn",
       "github": "GitHub"
+    },
+    "availability": {
+      "title": "Location & availability",
+      "location": {
+        "label": "Location",
+        "value": "Aichi, Japan"
+      },
+      "graduation": {
+        "label": "Expected graduation",
+        "value": "March 2027"
+      },
+      "available": {
+        "label": "Availability",
+        "value": "March 2027 (full-time employment)"
+      },
+      "relocation": {
+        "label": "Relocation",
+        "value": "Available depending on job location"
+      }
     }
+  },
+  "meta": {
+    "title": "Bekhzod Qodirboev | Angular & .NET Full-Stack Developer Portfolio",
+    "description": "Portfolio of Bekhzod Qodirboev, a full-stack developer in Aichi, Japan, with experience building business web applications using Angular, TypeScript, C# and .NET. Projects, skills, education and certifications."
+  },
+  "a11y": {
+    "skip": "Skip to main content",
+    "language": "Select language",
+    "nav": "Section navigation"
+  },
+  "skills": {
+    "tag": "skills",
+    "title": "Technical Skills",
+    "learningBadge": "learning",
+    "legend": {
+      "practical": "Hands-on experience",
+      "learning": "Currently learning"
+    },
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Database",
+      "architecture": "Architecture",
+      "tools": "Tools & Infrastructure",
+      "cloud": "Cloud & DevOps"
+    }
+  },
+  "education": {
+    "tag": "education",
+    "title": "Education & Certifications",
+    "eduTitle": "Education",
+    "certTitle": "Certifications & Japanese language exams",
+    "langTitle": "Language skills",
+    "viewCert": "View certificate",
+    "note": "NAT-TEST is a separate examination from the JLPT. The JLPT N2 result is pending.",
+    "status": {
+      "obtained": "Obtained",
+      "score": "Score",
+      "pending": "Result pending"
+    },
+    "items": {
+      "tstu": {
+        "name": "Tashkent State Technical University",
+        "field": "Oil & Gas Business",
+        "period": "Sep 2020 – Jun 2024"
+      },
+      "iris": {
+        "name": "Iris Japanism Language School",
+        "field": "Japanese language school",
+        "period": "Apr 2025 – Mar 2027 (expected graduation)"
+      }
+    },
+    "certs": {
+      "jlptN4": {
+        "sub": "Japanese-Language Proficiency Test, N4"
+      },
+      "jtest": {
+        "sub": "Practical Japanese Examination, Grade D",
+        "value": "612 points"
+      },
+      "nat": {
+        "sub": "NAT-TEST Japanese, level Q2",
+        "value": "114 / 180 points"
+      },
+      "jlptN2": {
+        "sub": "Japanese-Language Proficiency Test, N2"
+      }
+    },
+    "languages": {
+      "uz": {
+        "name": "Uzbek",
+        "level": "Native"
+      },
+      "ru": {
+        "name": "Russian",
+        "level": "Fluent"
+      },
+      "en": {
+        "name": "English",
+        "level": "Intermediate"
+      },
+      "jp": {
+        "name": "Japanese",
+        "level": "Currently studying · NAT-TEST Q2 (114/180)"
+      }
+    }
+  },
+  "learning": {
+    "tag": "learning",
+    "title": "Cloud & System Architecture",
+    "lead": "I am expanding my technical interests toward cloud computing and system architecture, and developing them step by step.",
+    "note": "study topics, not professional experience",
+    "items": {
+      "i1": "Cloud Computing",
+      "i2": "Cloud Architecture",
+      "i3": "System Design",
+      "i4": "Distributed Systems",
+      "i5": "Infrastructure as Code",
+      "i6": "Terraform",
+      "i7": "Cloud Infrastructure",
+      "i8": "Scalability and High Availability"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Bekhzod Qodirboev. All rights reserved."
   }
 }

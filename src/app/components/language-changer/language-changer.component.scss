@@ -1,3 +1,11 @@
 :host ::ng-deep .p-select-overlay {
   background: var(--bg) !important;
 }
+
+.lang-flag {
+  display: block;
+  width: 22px;
+  height: 15px;
+  border-radius: 2px;
+  box-shadow: 0 0 0 1px var(--line);
+}

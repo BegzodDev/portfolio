@@ -1,7 +1,9 @@
+<a class="skip-link" href="#main">{{ "a11y.skip" | transloco }}</a>
+
 <div class="shell">
   <app-sidebar></app-sidebar>
 
-  <!-- Mobile bar (visible only below 860px, sidebar hides itself) -->
+  <!-- Mobile bar (visible only below 860px, the sidebar hides itself) -->
   <div class="mobile-bar">
     <div class="top-side">
       <div class="name">bekhzod<span>.dev</span></div>
@@ -9,38 +11,33 @@
         <app-language-changer></app-language-changer>
       }
     </div>
-    <nav class="mobile-nav">
-      <div class="mobile-nav__track">
-        <div class="mobile-nav__group">
-          <a href="#about">about</a>
-          <span class="dot">•</span>
-          <a href="#projects">projects</a>
-          <span class="dot">•</span>
-          <a href="#contracts">experience</a>
-          <span class="dot">•</span>
-          <a href="#contact">contact</a>
-          <span class="dot">•</span>
-        </div>
-        <div class="mobile-nav__group" aria-hidden="true">
-          <a href="#about">about</a>
-          <span class="dot">•</span>
-          <a href="#projects">projects</a>
-          <span class="dot">•</span>
-          <a href="#contracts">experience</a>
-          <span class="dot">•</span>
-          <a href="#contact">contact</a>
-          <span class="dot">•</span>
-        </div>
-      </div>
+    <nav class="mobile-nav" [attr.aria-label]="'a11y.nav' | transloco">
+      <ul class="mobile-nav__list">
+        @for (item of nav.items; track item.id) {
+          <li>
+            <a
+              [href]="'#' + item.id"
+              [class.active]="nav.activeId() === item.id"
+              [attr.aria-current]="nav.activeId() === item.id ? 'location' : null"
+              >{{ item.label | transloco }}</a
+            >
+          </li>
+        }
+      </ul>
     </nav>
   </div>
 
-  <main>
+  <div class="content">
     <app-topbar></app-topbar>
-    <app-hero></app-hero>
-    <app-projects></app-projects>
-    <app-experience></app-experience>
-    <app-contact></app-contact>
+    <main id="main" tabindex="-1">
+      <app-hero></app-hero>
+      <app-skills></app-skills>
+      <app-projects></app-projects>
+      <app-experience></app-experience>
+      <app-education></app-education>
+      <app-learning></app-learning>
+      <app-contact></app-contact>
+    </main>
     <app-footer></app-footer>
-  </main>
+  </div>
 </div>

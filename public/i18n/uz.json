@@ -5,7 +5,7 @@
     "name": "Bekhzod",
     "surname": "Qodirboev",
     "role": "Angular & .NET Full-Stack Dasturchi.",
-    "lead": "Yaponiyada joylashgan full-stack dasturchi, Angular va .NET texnologiyalarida tajribaga ega, startap g'oyalarini Yaponiya bozorida hayotga tatbiq etishga intiladi.",
+    "lead": "Yaponiyada joylashgan full-stack dasturchi. Angular, TypeScript, C# va .NET yordamida biznes veb-ilovalar ishlab chiqish tajribasiga ega. Backend dasturlash, bulutli hisoblash, tizim arxitekturasi va taqsimlangan tizimlarga qiziqadi.",
     "ctaProjects": "Loyihalarni ko'rish",
     "ctaContact": "Bog'lanish",
     "terminal": {
@@ -15,17 +15,26 @@
       "skillsOut": "Angular, TypeScript, ASP.NET Core, C#, SQL Server, Docker"
     },
     "summaryTitle": "Men haqimda",
-    "summaryP1": "Men Angular va .NET texnologiyalariga ixtisoslashgan full-stack dasturchiman, veb-ilovalar yaratishda frontend'dan backend'gacha bo'lgan barcha jarayonlarni boshqaraman. Hozirda Yaponiyada til maktabida o'qiyman va Yaponiya IT bozoriga kirishni rejalashtiryapman.",
-    "summaryP2": "Uzoq muddatli maqsadim — Yaponiyada startap qurish yoki Google, Amazon kabi yirik texnologik kompaniyalarda ishlash. Men o'zbek, rus va yapon tillarida gaplashaman, bu turli jamoalar bilan samarali hamkorlik qilishimga yordam beradi."
+    "summaryP1": "Men Angular va .NET ga ixtisoslashgan full-stack dasturchiman va veb-ilovalarning frontend hamda backend qismlarida ishlayman. Tajribam REST API yaratish, JWT asosidagi autentifikatsiya va avtorizatsiya, Entity Framework Core va relatsion ma'lumotlar bazalari bilan ishlash, shuningdek nosozliklarni tuzatish, testlash va deploy jarayonlarida qatnashishni o'z ichiga oladi.",
+    "summaryP2": "Men muhandis sifatidagi ko'nikmalarimni yanada oshirish uchun yangi texnologiyalar va bilimlarni o'rganishni va faol ravishda o'zlashtirishni davom ettirish niyatidaman. Shuningdek, men IT sohasidagi doimiy o'zgarib borayotgan tendentsiyalarga qiziqishni davom ettirmoqchiman va o'rganganlarimni haqiqiy rivojlanishga qo'llamoqchiman, bundan ham qimmatliroq xizmatlarnи ko'rsata oladigan muhandis bo'lishni maqsad qilganman."
   },
   "stack": {
-    "frontend": { "key": "Frontend", "value": "Angular, TypeScript" },
-    "backend": { "key": "Backend", "value": "ASP.NET Core, C#" },
+    "frontend": {
+      "key": "Frontend",
+      "value": "Angular, TypeScript, PrimeNG"
+    },
+    "backend": {
+      "key": "Backend",
+      "value": "C#, ASP.NET Core, EF Core"
+    },
     "database": {
       "key": "Ma'lumotlar bazasi",
-      "value": "SQL Server, PostgreSQL"
+      "value": "PostgreSQL, MySQL, SQL Server"
     },
-    "tools": { "key": "Vositalar", "value": "Git, Docker, Azure" },
+    "tools": {
+      "key": "Vositalar",
+      "value": "Git, GitHub, Docker, RabbitMQ"
+    },
     "languages": {
       "key": "Tillar",
       "US": "Eng",
@@ -34,7 +43,10 @@
       "UZ": "Uzb",
       "value": "O'zb · Rus · Eng · Jap"
     },
-    "location": { "key": "Joylashuv", "value": "Aichi, Yaponiya 🇯🇵" }
+    "location": {
+      "key": "Joylashuv",
+      "value": "Aichi, Yaponiya 🇯🇵"
+    }
   },
   "sidebar": {
     "role": "Dasturchi",
@@ -42,7 +54,10 @@
       "about": "men haqimda",
       "projects": "loyihalar",
       "experience": "tajriba",
-      "contact": "bog'lanish"
+      "contact": "bog'lanish",
+      "skills": "ko'nikmalar",
+      "education": "ta'lim",
+      "learning": "o'rganish"
     }
   },
   "projects": {
@@ -54,65 +69,73 @@
       "uds": {
         "name": "UDS Tez Yordam Tizimi",
         "description": "Tez yordam mashinalari va bemorlarni boshqarish uchun mo‘ljallangan platforma.",
-        "highlight1": "Tez yordamni real vaqt rejimida kuzatish",
-        "highlight2": "Chaqiruvlar va bemorlarni boshqarish",
-        "highlight3": "Rolga asoslangan kirish va hisobotlar",
-        "meta": "Angular • .NET 8 • ASP.NET Core • PostgreSQL • SignalR"
+        "context": "BePro DevHub",
+        "r1": "Frontend va backend ishlab chiqishda qatnashdim",
+        "r2": "Angular va .NET yordamida real vaqt funksiyalarini amalga oshirdim",
+        "i1": "SignalR orqali real vaqtdagi aloqa",
+        "i2": "Turli foydalanuvchi rollari uchun rolga asoslangan kirish nazorati",
+        "i3": "PostgreSQL ma'lumotlar bazasi bilan ASP.NET Core (.NET 8) backend",
+        "f1": "Tez yordamni real vaqt rejimida kuzatish",
+        "f2": "Chaqiruvlar va bemorlarni boshqarish",
+        "f3": "Rolga asoslangan kirish va hisobotlar"
       },
       "medData": {
         "name": "MedData Tibbiyot Platformasi",
         "description": "Bemorlar, shifokorlar, qabul va tibbiy ma'lumotlarni boshqarish tizimi.",
-        "highlight1": "Elektron tibbiy kartalar",
-        "highlight2": "Qabul vaqtlarini boshqarish",
-        "highlight3": "Analitika paneli",
-        "meta": "Angular • ASP.NET Core • EF Core • PostgreSQL"
+        "context": "BePro DevHub",
+        "r1": "Tibbiy ma'lumotlarni boshqarish modullarini ishlab chiqdim",
+        "r2": "API integratsiyasi va biznes-logikani amalga oshirdim",
+        "i1": "PostgreSQL ustida Entity Framework Core orqali ma'lumotlarga kirish",
+        "i2": "Ma'lumotlar bazasi unumdorligini optimallashtirish",
+        "i3": "ASP.NET Core'da backend biznes-logikasi",
+        "f1": "Elektron tibbiy kartalar",
+        "f2": "Qabul vaqtlarini boshqarish",
+        "f3": "Analitika paneli"
       },
       "dmsTeeth": {
         "name": "DMS Teeth",
         "description": "Stomatologiya klinikasini boshqarish tizimi.",
-        "highlight1": "Bemor davolash tarixini yuritish",
-        "highlight2": "Qabul va to'lovlarni boshqarish",
-        "highlight3": "Administrator paneli",
-        "meta": "Angular • .NET • MySQL • JWT Authentication"
+        "context": "BePro DevHub",
+        "r1": "Bemorlar, qabullar, shifokorlar va to'lovlar modullarini yaratdim",
+        "i1": "JWT asosidagi autentifikatsiya",
+        "i2": "MySQL'da saqlanadigan relatsion ma'lumotlar",
+        "i3": ".NET backend va Angular frontend",
+        "f1": "Bemor davolash tarixini yuritish",
+        "f2": "Qabul va to'lovlarni boshqarish",
+        "f3": "Administrator paneli"
       },
       "mokas": {
         "name": "Mokas Restoran POS Tizimi",
         "description": "Restoran uchun POS, buyurtmalar, menyu va savdo hisobotlarini boshqarish tizimi.",
-        "highlight1": "POS va buyurtmalarni boshqarish",
-        "highlight2": "Menyu va ombor boshqaruvi",
-        "highlight3": "Savdo statistikasi paneli",
-        "meta": "HTML • JavaScript • bootstrap • CSS"
+        "context": "Tijorat loyihasi",
+        "r1": "Tizimni noldan loyihalab, ishlab chiqdim",
+        "i1": "HTML, CSS, JavaScript va Bootstrap'da yozilgan frontend",
+        "f1": "POS va buyurtmalarni boshqarish",
+        "f2": "Menyu va ombor boshqaruvi",
+        "f3": "Savdo statistikasi paneli"
       }
+    },
+    "labels": {
+      "features": "Asosiy imkoniyatlar",
+      "responsibilities": "Mening vazifalarim",
+      "implementation": "Texnik amalga oshirish",
+      "technologies": "Texnologiyalar"
     }
   },
   "experience": {
     "tag": "experience",
-    "title": "Ish tajribasi va kontraktlar",
+    "title": "Ish tajribasi",
     "items": {
-      "commitOne": {
-        "msg": "Angular va .NET Full-Stack Dasturchisi",
-        "meta": "2022 – 2024 | BePro DevHub | Toshkent, O'zbekiston",
-        "body": "Angular va ASP.NET Core yordamida korporativ veb-ilovalarni ishlab chiqdim. REST API, JWT autentifikatsiyasi, Entity Framework Core, PostgreSQL, MySQL va Clean Architecture asosida tizimlar yaratdim."
-      },
-      "commitTwo": {
-        "msg": "UDS Tez Yordam Boshqaruv Tizimi",
-        "meta": "BePro DevHub",
-        "body": "Tez yordam xizmatlari uchun boshqaruv tizimini ishlab chiqishda ishtirok etdim. Angular frontend va .NET backend yordamida real vaqt rejimidagi funksiyalarni yaratdim."
-      },
-      "commitThree": {
-        "msg": "MedData Tibbiy Platformasi",
-        "meta": "BePro DevHub",
-        "body": "Tibbiy muassasalar uchun ma'lumotlarni boshqarish tizimini ishlab chiqishda qatnashdim. API integratsiyasi, ma'lumotlar bazasi optimizatsiyasi va biznes logikasini amalga oshirdim."
-      },
-      "commitFour": {
-        "msg": "DMS Teeth Stomatologiya Tizimi",
-        "meta": "BePro DevHub",
-        "body": "Stomatologiya klinikasi uchun bemorlar, qabullar, shifokorlar va to'lovlarni boshqarish modullarini ishlab chiqdim."
-      },
-      "commitFive": {
-        "msg": "Mokas Restoran Boshqaruv Tizimi",
-        "meta": "Shaxsiy / Tijorat Loyihasi",
-        "body": "Restoran uchun buyurtmalar va boshqaruv tizimini noldan ishlab chiqdim. Angular va ASP.NET Core asosida to'liq full-stack yechim yaratdim."
+      "bepro": {
+        "msg": "Full-Stack dasturchi",
+        "meta": "2023-yil aprel – 2025-yil mart | BePro DevHub | Toshkent, O'zbekiston",
+        "b1": "Angular va ASP.NET Core yordamida biznesga yo'naltirilgan veb-ilovalarni ishlab chiqdim.",
+        "b2": "REST API va backend biznes-logikasini amalga oshirdim.",
+        "b3": "Entity Framework Core va relatsion ma'lumotlar bazalari bilan ishladim.",
+        "b4": "JWT yordamida autentifikatsiya va avtorizatsiyani amalga oshirdim.",
+        "b5": "Frontend va backend ishlab chiqishda qatnashdim.",
+        "b6": "Dasturchilar va dizaynerlar bilan hamkorlik qildim.",
+        "b7": "Nosozliklarni tuzatish, testlash va deploy jarayonlarida qatnashdim."
       }
     }
   },
@@ -124,6 +147,130 @@
       "email": "Email",
       "linkedin": "LinkedIn",
       "github": "GitHub"
+    },
+    "availability": {
+      "title": "Joylashuv va ishga tayyorlik",
+      "location": {
+        "label": "Joylashuv",
+        "value": "Aichi, Yaponiya"
+      },
+      "graduation": {
+        "label": "Bitirish muddati",
+        "value": "2027-yil mart"
+      },
+      "available": {
+        "label": "Ishga tayyorlik",
+        "value": "2027-yil mart (to'liq stavka)"
+      },
+      "relocation": {
+        "label": "Ko'chish",
+        "value": "Ish joyiga qarab ko'chib o'tish mumkin"
+      }
     }
+  },
+  "meta": {
+    "title": "Bekhzod Qodirboev | Angular va .NET Full-Stack dasturchi portfoliosi",
+    "description": "Yaponiyaning Aichi prefekturasidagi full-stack dasturchi Bekhzod Qodirboevning portfoliosi: Angular, TypeScript, C# va .NET bilan biznes veb-ilovalar ishlab chiqish tajribasi. Loyihalar, ko'nikmalar, ta'lim va sertifikatlar."
+  },
+  "a11y": {
+    "skip": "Asosiy kontentga o'tish",
+    "language": "Tilni tanlash",
+    "nav": "Bo'limlar navigatsiyasi"
+  },
+  "skills": {
+    "tag": "skills",
+    "title": "Texnik ko'nikmalar",
+    "learningBadge": "o'rganmoqda",
+    "legend": {
+      "practical": "Amaliy tajriba",
+      "learning": "Hozir o'rganmoqdaman"
+    },
+    "groups": {
+      "frontend": "Frontend",
+      "backend": "Backend",
+      "database": "Ma'lumotlar bazalari",
+      "architecture": "Arxitektura",
+      "tools": "Vositalar va infratuzilma",
+      "cloud": "Bulut va DevOps"
+    }
+  },
+  "education": {
+    "tag": "education",
+    "title": "Ta'lim va sertifikatlar",
+    "eduTitle": "Ta'lim",
+    "certTitle": "Sertifikatlar va yapon tili imtihonlari",
+    "langTitle": "Til bilimi",
+    "viewCert": "Sertifikatni ko'rish",
+    "note": "NAT-TEST JLPT'dan alohida imtihon. JLPT N2 natijasi kutilmoqda.",
+    "status": {
+      "obtained": "Olingan",
+      "score": "Natija",
+      "pending": "Natija kutilmoqda"
+    },
+    "items": {
+      "tstu": {
+        "name": "Toshkent davlat texnika universiteti",
+        "field": "Neft va gaz biznesi (Oil & Gas Business)",
+        "period": "2020-yil sentabr – 2024-yil iyun"
+      },
+      "iris": {
+        "name": "Iris Japanism Language School",
+        "field": "Yapon tili maktabi",
+        "period": "2025-yil aprel – 2027-yil mart (bitirish kutilmoqda)"
+      }
+    },
+    "certs": {
+      "jlptN4": {
+        "sub": "Yapon tili malakasi imtihoni (JLPT), N4"
+      },
+      "jtest": {
+        "sub": "Amaliy yapon tili imtihoni (J.TEST), D daraja",
+        "value": "612 ball"
+      },
+      "nat": {
+        "sub": "NAT-TEST yapon tili, Q2 daraja",
+        "value": "114 / 180 ball"
+      },
+      "jlptN2": {
+        "sub": "Yapon tili malakasi imtihoni (JLPT), N2"
+      }
+    },
+    "languages": {
+      "uz": {
+        "name": "O'zbek tili",
+        "level": "Ona tili"
+      },
+      "ru": {
+        "name": "Rus tili",
+        "level": "Erkin"
+      },
+      "en": {
+        "name": "Ingliz tili",
+        "level": "O'rta"
+      },
+      "jp": {
+        "name": "Yapon tili",
+        "level": "O'rganmoqdaman · NAT-TEST Q2 (114/180)"
+      }
+    }
+  },
+  "learning": {
+    "tag": "learning",
+    "title": "Bulut va tizim arxitekturasi",
+    "lead": "Texnik qiziqishlarimni bulutli hisoblash va tizim arxitekturasi tomon kengaytirmoqdaman va ularni bosqichma-bosqich rivojlantirmoqdaman.",
+    "note": "o'rganilayotgan mavzular, kasbiy tajriba emas",
+    "items": {
+      "i1": "Bulutli hisoblash",
+      "i2": "Bulut arxitekturasi",
+      "i3": "Tizim dizayni",
+      "i4": "Taqsimlangan tizimlar",
+      "i5": "Infrastructure as Code",
+      "i6": "Terraform",
+      "i7": "Bulut infratuzilmasi",
+      "i8": "Masshtablanuvchanlik va yuqori mavjudlik"
+    }
+  },
+  "footer": {
+    "copyright": "© 2026 Bekhzod Qodirboev. Barcha huquqlar himoyalangan."
   }
 }

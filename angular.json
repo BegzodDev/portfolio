@@ -30,7 +30,7 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.scss", "src/assets/flags.css"],
+            "styles": ["src/styles.scss"],
             "scripts": []
           },
           "configurations": {
@@ -85,7 +85,7 @@
                 "input": "public"
               }
             ],
-            "styles": ["src/styles.scss", "src/assets/flags.css"],
+            "styles": ["src/styles.scss"],
             "scripts": []
           }
         }

@@ -4,24 +4,35 @@
     <div class="role">{{ "sidebar.role" | transloco }}</div>
   </div>
 
-  <div class="tree-label">portfolio/</div>
-  <ul class="tree">
-    <li class="tree-item" *ngFor="let item of navItems">
-      <a [href]="item.href" [class.active]="item.active">
-        <span>{{ item.label | transloco }}</span>
-        <span class="ext">{{ item.ext }}</span>
-      </a>
-    </li>
-  </ul>
+  <nav [attr.aria-label]="'a11y.nav' | transloco">
+    <div class="tree-label" aria-hidden="true">portfolio/</div>
+    <ul class="tree">
+      @for (item of nav.items; track item.id) {
+        <li class="tree-item">
+          <a
+            [href]="'#' + item.id"
+            [class.active]="nav.activeId() === item.id"
+            [attr.aria-current]="nav.activeId() === item.id ? 'location' : null"
+          >
+            <span>{{ item.label | transloco }}</span>
+            <span class="ext" aria-hidden="true">{{ item.ext }}</span>
+          </a>
+        </li>
+      }
+    </ul>
+  </nav>
 
   <div class="sidebar-footer">
     <a
       href="https://www.linkedin.com/in/bekhzod-qodirboev-a38b0a262"
       target="_blank"
-      rel="noopener"
+      rel="noopener noreferrer"
       >LinkedIn</a
     >
-    <a href="https://github.com/BegzodDev" target="_blank" rel="noopener"
+    <a
+      href="https://github.com/BegzodDev"
+      target="_blank"
+      rel="noopener noreferrer"
       >GitHub</a
     >
     <a href="mailto:begzodpublic@gmail.com">Email</a>
